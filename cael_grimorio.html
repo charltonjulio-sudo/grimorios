@@ -479,6 +479,8 @@ const SPELL_DB = [
 {"id": "visao_cacador", "name": "Visão do Caçador", "nivel": "N3", "pm": "3", "school": "util", "lvl": "arcana 3 (transmutação)", "exec": "Ação padrão", "alc": "Pessoal", "alvo": "Você", "dur": "1 hora", "tr": "Nenhum", "cd": "—", "desc": "O conjurador ganha uma visão especial, enxergando objetos e criaturas pela quantidade de calor que emitem. Esta visão infravermelha permite ao arcano ver criaturas invisíveis e ignorar camuflagem (incluindo camuflagem total). Além disso, concede +5 em testes de percepção visuais para notar criaturas escondidas, +5 em testes de Sobrevivência para rastrear e +2 nas jogadas de ataque.", "cael": "<strong>3 PM · 1 hora</strong>. +2 nos ataques com arco por uma hora inteira, vê invisíveis e ignora camuflagem total. Com o Faro do familiar, fecha a cobertura contra furtividade.", "tags": ["Transmutação", "Visão", "Buff"], "star": false, "prepared": true, "arcana": true},
 {"id": "maos_magicas", "name": "Mãos Mágicas", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (transmutação)", "exec": "Ação padrão", "alc": "9m", "alvo": "1 objeto com até 2kg", "dur": "Concentração", "tr": "Nenhum", "cd": "—", "desc": "Você pode mover um objeto à distância. A cada rodada, você pode mover o objeto até 4,5m em qualquer direção (até o alcance da magia).", "cael": "<strong>0 PM</strong>. Alavancas, chaves e objetos suspeitos sem se expor. Com o tamanho Mínimo da Sprite, ótima para exploração furtiva.", "tags": ["Transmutação", "Sem PM", "Exploração"], "star": false, "prepared": true, "arcana": true},
 {"id": "mensagem", "name": "Mensagem", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (transmutação)", "exec": "Ação padrão", "alc": "30m", "alvo": "1 criatura", "dur": "1 minuto", "tr": "Nenhum", "cd": "—", "desc": "Você e o alvo podem trocar mensagens telepaticamente. Mensagem transmite som, não significado ou seja, você e o alvo devem falar um idioma comum para se entenderem.", "cael": "<strong>0 PM</strong>. Cael faz o reconhecimento voando e reporta em silêncio. Exige idioma em comum com o alvo.", "tags": ["Transmutação", "Sem PM", "Scouting"], "star": false, "prepared": true, "arcana": true},
+{"id": "raio_frio", "name": "Raio de Frio", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (frio)", "exec": "Ação padrão", "alc": "9m", "alvo": "Raio", "dur": "Instantânea", "tr": "Reflexos (veja abaixo)", "cd": "CD 13", "desc": "Você dispara um raio de frio. Faça um ataque de toque à distância. Se acertar, o alvo sofre 1d3 pontos de dano, e penalidade de –1 nas jogadas de ataque na rodada seguinte.", "cael": "<strong>0 PM</strong>. Com ½ nível: <strong>1d3+3</strong>, e o alvo fica com −1 nos ataques na rodada seguinte. Com Acumular Energia (+2 PM, ação de movimento): 1d4+3. Opção contra inimigos imunes ou resistentes a fogo. Em Chamas! e Evocação Econômica não se aplicam.", "tags": ["Frio", "Sem PM", "Toque distância"], "star": false, "prepared": true, "arcana": true},
+{"id": "raio_acido", "name": "Raio de Ácido", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (ácido)", "exec": "Ação padrão", "alc": "9m", "alvo": "Raio", "dur": "Instantânea", "tr": "Reflexos (veja abaixo)", "cd": "CD 13", "desc": "Você dispara um raio de ácido. Faça um ataque de toque à distância. Se acertar, o alvo sofre 1d3 pontos de dano, mais 1 ponto de dano na rodada seguinte.", "cael": "<strong>0 PM</strong>. Com ½ nível: <strong>1d3+3</strong>, mais 1 na rodada seguinte. Com Acumular Energia (+2 PM, ação de movimento): 1d4+3. Opção contra inimigos imunes ou resistentes a fogo. Em Chamas! e Evocação Econômica não se aplicam.", "tags": ["Ácido", "Sem PM", "Toque distância"], "star": false, "prepared": true, "arcana": true},
 {"id": "astucia_raposa", "name": "Astúcia da Raposa", "nivel": "N2", "pm": "2", "school": "util", "lvl": "arcana 2 (transmutação)", "exec": "Ação padrão", "alc": "Toque", "alvo": "1 criatura", "dur": "1 minuto", "tr": "Nenhum", "cd": "—", "desc": "Esta magia acelera o raciocínio do alvo, fornecendo Inteligência +4. Um aumento temporário de Inteligência não concede perícias ou PM adicionais, mas aumenta a CD para resistir a magias.", "cael": "<strong>2 PM · 1 minuto</strong>. INT 16 → 20 (mod +3 → +5): CD arcana <strong>13+N → 15+N</strong> (Bola de Fogo CD 18). Duração curta: só vale lançar no início de uma luta longa, antes das magias com TR. O toggle na barra lateral atualiza a CD exibida.", "tags": ["Transmutação", "Buff", "CD +2"], "star": false, "prepared": true, "arcana": true},
 {"id": "orientacao", "name": "Orientação", "nivel": "N0", "pm": "0", "school": "natureza", "arcana": false, "lvl": "divina 0 (adivinhação)", "exec": "Ação padrão", "alc": "Toque", "alvo": "1 criatura", "dur": "1 minuto ou até ser descarregada", "tr": "Nenhum", "cd": "—", "desc": "O alvo desta magia recebe um bônus de +1 em uma jogada ou teste realizado dentro da duração da magia. O bônus deve ser usado antes da jogada ou teste ser feito.", "cael": "<strong>Divina · 0 PM</strong>. +1 gratuito antes de um teste importante (Sobrevivência, Adestrar Animais, Diplomacia). Declare antes de rolar.", "tags": ["Adivinhação", "Divina", "Sem PM"], "star": false, "prepared": true},
 {"id": "purificar_alimentos", "name": "Purificar Alimentos", "nivel": "N0", "pm": "0", "school": "natureza", "arcana": false, "lvl": "divina 0 (transmutação)", "exec": "Ação padrão", "alc": "9m", "alvo": "Até 1kg de comida ou bebida", "dur": "Instantânea", "tr": "Nenhum", "cd": "—", "desc": "Esta magia purifica comida ou bebida suja, estragada, contaminada ou envenenada, deixando-a pronta para consumo.", "cael": "<strong>Divina · 0 PM</strong>. Água de poço suspeita, banquete de anfitrião duvidoso, rações estragadas: resolve sem custo.", "tags": ["Transmutação", "Divina", "Sem PM", "Exploração"], "star": false, "prepared": true},
@@ -505,7 +507,7 @@ const COMBO_DB = [
 {"id": "fada_infernal", "name": "Fada Infernal (Explosão)", "pm": "4 PM", "type": "combat", "steps": ["T1–T3: <strong>Em Chamas!</strong> como ação de movimento a cada turno (1 PM cada). 3 pilhas: +3 de dano em fogo, resistência 6, 6 em quem atacar corpo a corpo.", "T4: <strong>Em Chamas!</strong> pela 4ª vez, antes da dissipação: a aura <strong>explode</strong> causando <strong>20 de fogo</strong> em cada criatura a até 6m.", "A ação padrão de cada turno fica livre para Bola de Fogo, Raio de Fogo ou arco."], "resultado": "Três turnos de aura +3 e depois <strong>20 fixos em área</strong>, sem TR no texto.", "nota": "A explosão atinge todo mundo a 6m. Aliados com <strong>Fogo Amigo</strong> ignoram o dano; sem ele, avise antes."},
 {"id": "arco_chamas", "name": "Arco de Chamas", "pm": "5 PM", "type": "combat", "steps": ["Pré-combate: <strong>Flecha de Chamas</strong> (2 PM). 5 flechas com +1d6+3 de fogo por 1 hora.", "<strong>Velocidade</strong> (3 PM): +2 ataque, CA e Reflexos; voo 21m.", "Ação completa: 2 disparos de arco, cada um com 1d12 + 1d6+3 de fogo."], "resultado": "2 ataques por turno, cada um com ~13 de média. <strong>~26 por turno</strong> se os dois acertarem.", "nota": "Cael está sem arco no momento: este combo precisa de um. Visão do Caçador (+2 ataque, 1 hora) soma bem aqui. As 5 flechas acabam em 3 turnos."},
 {"id": "desaparece_queima", "name": "Emboscada da Fada", "pm": "7 PM", "type": "combat", "steps": ["Antes: <strong>Fogo Amigo</strong> (2 PM) no grupo e <strong>Esfera de Invisibilidade</strong> (3 PM) para posicionar todo mundo.", "Abertura: <strong>Combustão em Massa</strong> (2 PM, <em>ação livre</em>) em até 5 inimigos: 1d6+3 em cada.", "No mesmo turno, ação padrão: <strong>Bola de Fogo</strong> sobre o grupo inimigo. Aliados dentro da área não sofrem nada."], "resultado": "Até 5 inimigos queimando e uma Bola de Fogo no primeiro turno. <strong>Abertura de combate demolidora.</strong>", "nota": "Duas magias no mesmo turno dependem de a mesa não limitar conjurações por rodada; confirme com o mestre."},
-{"id": "ciclo_familiar", "name": "Ciclo do Familiar", "pm": "0 PM", "type": "combat", "steps": ["<strong>Lulu (familiar)</strong> mantém o Faro: detecta invisíveis a 9m e elimina emboscadas.", "Ação de movimento: ordem ao companheiro animal para flanquear o alvo.", "<em>Flanqueamento:</em> +2 nos ataques de Cael contra o alvo flanqueado."], "resultado": "Detecção de invisíveis e flanqueamento constante. <strong>0 PM.</strong>", "nota": "Além do Lulu, a única detecção de invisibilidade é Visão do Caçador (3 PM). Mantenha o Lulu por perto."},
+{"id": "ciclo_familiar", "name": "Ciclo do Familiar", "pm": "0 PM", "type": "combat", "steps": ["<strong>Faro de Cael</strong> (dado por Lulu, familiar cão): detecta invisíveis a 9m e elimina emboscadas.", "Ação de movimento: ordem ao companheiro animal para flanquear o alvo.", "<em>Flanqueamento:</em> +2 nos ataques de Cael contra o alvo flanqueado."], "resultado": "Detecção de invisíveis e flanqueamento constante. <strong>0 PM.</strong>", "nota": "Além do Faro, a única detecção de invisibilidade é Visão do Caçador (3 PM). Mantenha o Lulu por perto."},
 {"id": "buffer_durabilidade", "name": "Fortaleza Alada", "pm": "7 PM", "type": "def", "steps": ["Início do dia: <strong>Armadura Arcana</strong> (1 PM, 1 hora): CA 23 → 27.", "Começo da luta: <strong>Velocidade</strong> (3 PM): CA 29, Reflexos +6, voo 21m.", "Quando o corpo a corpo encostar: <strong>Campo de Força Menor</strong> (3 PM, <em>ação livre</em>): 20 de absorção contra golpes físicos."], "resultado": "CA 29 e 20 de escudo físico sobre os 56 PV. <strong>Cael difícil de derrubar no braço.</strong>", "nota": "CA 29 é no chão: voando, Asas de Aço não protege e a CA fica em 25. O Campo de Força não segura magia nem dano elemental. Contra conjuradores, a defesa é distância e Reflexos."},
 {"id": "infiltracao_total", "name": "Infiltração Total", "pm": "4 PM", "type": "rp", "steps": ["<strong>Esfera de Invisibilidade</strong> (3 PM): todo o grupo a até 3m do alvo fica invisível por 1 minuto.", "<strong>Disfarce Ilusório</strong> (1 PM, 1 hora): Cael parece outra pessoa, de qualquer tamanho, com +10 em Enganação.", "<strong>Mensagem</strong> (0 PM) para coordenar o grupo em silêncio."], "resultado": "Grupo invisível, Cael disfarçada e comunicação silenciosa. <strong>Infiltração completa por 4 PM.</strong>", "nota": "Alterar-se (2 PM) dá transformação real, mas só até tamanho Minúsculo. Para parecer humana, Disfarce Ilusório."},
 {"id": "wynna_fundamentalista", "name": "Dogma de Wynna", "pm": "0 PM", "type": "rp", "steps": ["Wynna exige: <em>nunca recusar-se a lançar uma magia que qualquer pessoa peça, não importa qual magia seja essa.</em>", "Se um aliado ou NPC pedir uma magia, Cael <strong>deve lançar</strong>, mesmo que seja perigosa para ela.", "<em>Recompensa:</em> +2 em duas habilidades e +5 PM. <em>Penalidade por quebrar:</em> perde habilidades de classe por 1 mês."], "resultado": "Cael obrigada a lançar qualquer magia pedida. <strong>Gera conflitos dramáticos.</strong>", "nota": "Bênção e fraqueza ao mesmo tempo. NPCs manipuladores podem explorar isso."}
@@ -515,6 +517,8 @@ const COMBO_DB = [
 let HALF = 3;
 const DMG = {
  raio_fogo:       {kind:'dmg',n:1,d:4,half:true,fire:true,lbl:'por acerto'},
+ raio_frio:       {kind:'dmg',n:1,d:3,half:true,lbl:'por acerto, e −1 nos ataques do alvo na rodada seguinte'},
+ raio_acido:      {kind:'dmg',n:1,d:3,half:true,lbl:'por acerto, mais 1 na rodada seguinte'},
  combustao:       {kind:'dmg',n:1,d:6,half:true,fire:true,lbl:'ao lançar e no início de cada turno seu'},
  combustao_massa: {kind:'dmg',n:1,d:6,half:true,fire:true,targets:5,lbl:'por alvo, ao lançar e a cada turno'},
  bola_fogo:       {kind:'dmg',n:6,d:6,half:true,fire:true,lbl:'em cada criatura na área (Reflexos reduz à metade)'},
@@ -522,7 +526,7 @@ const DMG = {
  curar_ferimentos:{kind:'heal',n:1,d:8,flat:1,lbl:'PV recuperados (cura não recebe ½ nível)'},
  objeto_aleatorio:{kind:'table',n:2,d:6},
 };
-const STEP = {4:6,6:8,8:10,10:12};
+const STEP = {3:4,4:6,6:8,8:10,10:12};
 const OBJ = {2:'Um cajado',3:'Uma bala de funda',4:'Uma melancia',5:'Um colar de pérolas falsas',6:'Um barril grande cheio de manteiga',7:'Um sabre obra-prima',8:'Uma lente de aumento',9:'Uma granada',10:'Um escudo grande',11:'Uma galinha',12:'Um chapéu Enorme'};
 
 const SCH = {
@@ -581,6 +585,7 @@ const CAEL_TALENTS = [
 ];
 // Os números base da ficha já contam todos estes talentos: desativar ou excluir um deles tira o efeito.
 const TAL_VER=3;
+const MAG_VER=2, MAG_NOVAS=['raio_acido','raio_frio'];
 const TAL_FX={t_desl:{ini:-4,perc:-4},t_hesi:{ref:-3},t_doen:{fort:-3},t_fort:{fort:2},t_vonD:{von:2},t_vonM:{von:2}};
 const ACEL_MAX=3;
 const AURENNA={id:'aurenna',morto:true,nome:'Aurenna',tipo:'Parceira (Liderança)',especie:'Meio-dríade · arqueira nível 4 · Média',pvMax:48,ca:21,desl:9,fort:6,ref:10,von:3,ataque:'Arco longo magistral brutal equilibrado (x3)',atk:16,dano:'1d8+1d6+10',
@@ -642,7 +647,12 @@ function loadState(src){
  const op=s.pets||{}; s.pets={fam:Object.assign({buffs:{}},op.fam), brasa:Object.assign({buffs:{},forma:'lobo',baforada:false},op.brasa)};
  if(!['fada','chamas','pergaminho'].includes(s.theme)) s.theme='fada';
  if(!Array.isArray(s.spells)) s.spells=JSON.parse(JSON.stringify(SPELL_DB));
- s.spells=s.spells.filter(x=>x&&x.id&&x.name); s.spells.forEach(x=>{ if(x.arcana===undefined) x.arcana = x.school!=='natureza'; if(!SCH[x.school]) x.school='util'; });
+ s.spells=s.spells.filter(x=>x&&x.id&&x.name);
+ if((Number(s.magVer)||0)<MAG_VER){ // magias incluídas depois que o estado foi salvo: entram uma única vez
+  SPELL_DB.filter(n=>MAG_NOVAS.includes(n.id)&&!s.spells.some(x=>x.id===n.id||semAcento(x.name)===semAcento(n.name))).forEach(n=>{
+   const i=s.spells.findIndex(x=>x.id==='mensagem'); s.spells.splice(i<0?s.spells.length:i+1,0,JSON.parse(JSON.stringify(n))); });
+  s.magVer=MAG_VER;
+ } s.spells.forEach(x=>{ if(x.arcana===undefined) x.arcana = x.school!=='natureza'; if(!SCH[x.school]) x.school='util'; });
  if(!Array.isArray(s.tmp)) s.tmp=[]; if(!Array.isArray(s.log)) s.log=[]; if(!Array.isArray(s.logArchive)) s.logArchive=[]; s.combat=!!s.combat; s.round=Number(s.round)||0;
  if(typeof s.wallet!=='number'){ s.wallet=Math.round((Number(s.diario.to)||0)*100); s.wlog=(s.diario.toLog||[]).map(l=>({d:l.d,v:Math.round(l.v*100),m:l.m})); }
  if(!Array.isArray(s.wlog)) s.wlog=[]; if(!Array.isArray(s.itens)) s.itens=[];
@@ -1150,7 +1160,7 @@ const PETS={
   attr:{FOR:4,DES:15,CON:10,INT:4,SAB:12,CAR:6},
   attacks:[{n:'Mordida',d:'Acuidade com Arma',atk:4,dmg:'1',fixed:true}],
   skills:['Percepção +5'],traits:['Acuidade com Arma'],
-  notes:['PV = metade dos PV máximos da Cael (Vitalidade das Fadas incluída).','Faro: +4 em Sobrevivência para rastrear e percebe invisíveis a 9m <em>(da ficha anterior; confirme se continua valendo)</em>.']},
+  notes:['PV = metade dos PV máximos da Cael (Vitalidade das Fadas incluída).','Familiar cão: o Faro vai para Cael (veja 🎒 Itens & Perícias).']},
  brasa:{ico:'🐺',name:'Brashtar · “Brasa”',sub:'Companheiro animal · Lobo · Tamanho Grande · nível 6 (acompanha a Cael)',pv:'brasa',
   ca:21,melee:12,ranged:9,fort:6,ref:6,von:4,desl:9,init:12,
   attr:{FOR:24,DES:16,CON:16,INT:6,SAB:12,CAR:2},
@@ -1237,6 +1247,16 @@ function skillRows(treinada){
   const nota=a.split(' · ').filter(p=>!(p.includes('Desligado')&&!talOn('t_desl'))&&!(p.startsWith('Senso')&&!talOn('t_senso'))).join(' · ');
   return `<div>${i} ${n}<small>${nota}${t==null?' · só treinada: não pode usar':''}</small></div><div class="sv">${t==null?'—':`<button class="btn sm" onclick="rollFormula('1d20${sg(t).replace('−','-')}','${n}')" aria-label="Rolar ${n}">🎲 ${sg(t)}</button>`}</div>`; }).join('');
 }
+function empatiaTotal(){ return skillAdj('Diplomacia','Car',14)+lvlD().tot+5+dMod('CAR'); }
+function comunicacaoPanel(){ const e=empatiaTotal();
+ return `<article class="panel"><div class="panel-h"><h3>🗣 Comunicação e sentidos</h3></div><div class="panel-b">
+  <dl class="kv"><dt>Idiomas</dt><dd>Comum e Silvestre</dd>
+  <dt>Falar com animais</dt><dd>Racial (sprite): livre, sem teste e sem PM, como a magia Falar com Animais.</dd>
+  <dt>Empatia Selvagem</dt><dd>Druida Ermitão: comunica-se com animais, espíritos (normalmente fadas) e plantas inteligentes. O teste serve para mudar a atitude deles. Diplomacia + nível + CAR = <strong>${sg(e)}</strong></dd>
+  <dt>Faro</dt><dd>Familiar cão (Lulu): +4 em Sobrevivência para rastrear pelo faro e percebe criaturas a até 9m, mesmo invisíveis.</dd></dl>
+  <div class="toolbar" style="margin-top:.5rem"><button class="btn sm" onclick="rollFormula('1d20${sg(e).replace('−','-')}','Empatia Selvagem')">🎲 Empatia Selvagem ${sg(e)}</button>
+  <button class="btn sm" onclick="rollFormula('1d20${sg(skillAdj('Sobrevivência','Sab',12)+4).replace('−','-')}','Rastrear pelo faro')">🎲 Rastrear pelo faro ${sg(skillAdj('Sobrevivência','Sab',12)+4)}</button></div>
+ </div></article>`; }
 function renderItens(){
  const secs=[...new Set(ITEMS.map(i=>i.sec))];
  return `<div class="ph"><h2>🎒 Itens e perícias</h2><p>Perícias, ataques e o que Cael carrega.</p></div>
@@ -1246,6 +1266,7 @@ function renderItens(){
   <div class="per-cols"><div><h4>Treinadas <small>nível + 3 = ${lvlD().tot+3}</small></h4><div class="skill-list">${skillRows(true)}</div></div>
   <div><h4>Sem treino <small>½ nível = ${lvlD().half}</small></h4><div class="skill-list">${skillRows(false)}</div></div></div>
  </div></article>
+ ${comunicacaoPanel()}
  ${secs.map(sec=>ITEMS.filter(i=>i.sec===sec).map(it=>`<article class="panel"><div class="panel-h"><h3>${it.ico} ${it.name}</h3><span class="chip">${sec}</span></div><div class="panel-b">
   <div class="note" style="margin:0 0 .3rem">${it.type}</div>
   <dl class="kv">${it.kv.map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>
@@ -1609,7 +1630,7 @@ function renderLvlModal(){
    ${row('BBA',sg(D.bba))}${row('½ nível (CA, resistências, dano)','+'+D.half)}${row('Magia máxima',`arcana ${D.arcMax}º · divina ${D.divMax}º`)}
    ${row('Talentos pelo nível total',D.tal)}${row('Pontos de habilidade',D.hab)}${row('Graduação de perícia treinada','+'+(D.tot+3))}</table>
   <div class="fgrid" style="margin-top:.8rem"><div class="field"><label for="pv-extra">PV extra por nível (além de Vitalidade das Fadas)</label><input id="pv-extra" type="number" step="1" value="${S.pvExtra||0}" onchange="S.pvExtra=nb(this.value);setClassLevel('m',S.lvM);applyLevelLimits(S);buildRes();update();save();renderLvlModal()"></div></div>
-  <p class="side-hint" style="margin-top:.7rem">Regras do Módulo Básico. Com Vitalidade das Fadas, os PV por nível usam Carisma (${sg(D.vm)} agora). Mago: +2 PV + modificador (mínimo 1) e +3 PM arcano por nível; BBA +1 a cada 2 níveis; 2 magias novas por nível; nova magia a cada 2 níveis. Druida: +4 PV + modificador e +3 PM divino por nível; BBA de 3/4. Multiclasse: os PM de cada classe ficam separados e só a primeira classe dá os PV iniciais. Os números de hoje (Druida 1 / Mago 5) são o ponto de partida e já incluem raça e talentos; a página soma apenas o que cada nível novo dá. Bônus que crescem por nível (como +1 PV por nível) vão no campo acima. A Brasa acompanha o nível total (como diz a ficha dela); a Lulu tem sempre metade dos PV da Cael. Magias novas você escolhe.</p>`+lvlExtras();
+  <p class="side-hint" style="margin-top:.7rem">Regras do Módulo Básico. Com Vitalidade das Fadas, os PV por nível usam Carisma (${sg(D.vm)} agora). Mago: +2 PV + modificador (mínimo 1) e +3 PM arcano por nível; BBA +1 a cada 2 níveis; 2 magias novas por nível (Evocador: 1 de ácido, eletricidade, fogo ou frio + 1 de qualquer escola, exceto adivinhação); novo nível de magia a cada 2 níveis. Druida Ermitão: +4 PV + modificador e +3 PM divino por nível; 3 magias novas por nível; BBA de 3/4. Multiclasse: os PM de cada classe ficam separados e só a primeira classe dá os PV iniciais. Os números de hoje (Druida 1 / Mago 5) são o ponto de partida e já incluem raça e talentos; a página soma apenas o que cada nível novo dá. Bônus que crescem por nível (como +1 PV por nível) vão no campo acima. A Brasa acompanha o nível total (como diz a ficha dela); a Lulu tem sempre metade dos PV da Cael. Magias novas você escolhe.</p>`+lvlExtras();
 }
 
 // ═══ BÔNUS TEMPORÁRIOS ═══
@@ -1897,7 +1918,8 @@ function actEnts(){
 // ═══ NÍVEL: habilidades de classe, magias novas e Brasa ═══
 const CLS_FEAT={
  m:{1:'Mistérios arcanos, vínculo arcano',5:'Mistérios arcanos (talento de magia)',10:'Mistérios arcanos',15:'Mistérios arcanos',20:'Mistérios arcanos'},
- d:{1:'Código de conduta, divindade, empatia selvagem, vínculo natural',2:'Caminho da floresta',3:'Rastro invisível',5:'Forma selvagem',8:'Forma selvagem (2 habilidades)',9:'Imunidade a venenos',11:'Forma selvagem aprimorada',13:'Mil faces',14:'Forma selvagem (3 habilidades)',15:'Corpo atemporal',17:'Forma selvagem maior',20:'Forma selvagem (4 habilidades)'}
+ // Druida Ermitão (Manual do Devoto): sem Forma Selvagem nem Mil Faces
+ d:{1:'Código de conduta, devoto, empatia selvagem, vínculo natural',2:'Caminho da floresta',3:'Rastro invisível, terreno predileto',5:'Sítio sagrado',8:'Comunhão com a natureza (1/dia)',9:'Imunidade a venenos',10:'Sítio sagrado (2 metamágicos, até +3 PM)',11:'Temperado pelo clima (resistência 15)',14:'Comunhão com a natureza (à vontade)',15:'Corpo atemporal, sítio sagrado (3 metamágicos, até +4 PM)',17:'Temperado pelo clima (resistência 30)',20:'Sítio sagrado (4 metamágicos, até +5 PM)'}
 };
 function lvlPreview(cls){
  const a={lvM:S.lvM,lvD:S.lvD,pvExtra:S.pvExtra,talents:S.talents}, b={...a}; b[cls==='m'?'lvM':'lvD']++;
@@ -1905,7 +1927,7 @@ function lvlPreview(cls){
  const parts=[`PV ${sg(Bq.dPV-A.dPV)}`, cls==='m'?'PM arcano +3':'PM divino +3'];
  if(Bq.bba>A.bba) parts.push('BBA +1');
  if(Bq.half>A.half) parts.push('½ nível +1 (CA, resistências, dano)');
- parts.push(cls==='m'?'2 magias arcanas novas':'2 magias divinas novas');
+ parts.push(cls==='m'?'2 magias arcanas novas (1 de ácido, eletricidade, fogo ou frio + 1 de qualquer escola, exceto adivinhação)':'3 magias divinas novas');
  if(cls==='m'&&Bq.arcMax>A.arcMax) parts.push(`magias arcanas de ${Bq.arcMax}º`);
  if(cls==='d'&&Bq.divMax>A.divMax) parts.push(`magias divinas de ${Bq.divMax}º`);
  if(Bq.tot%2) parts.push('talento'); else parts.push('ponto de habilidade');
@@ -1914,11 +1936,11 @@ function lvlPreview(cls){
 }
 function lvlExtras(){
  const D=lvlD(), feats=k=>Object.entries(CLS_FEAT[k]).filter(([l])=>+l<=(k==='m'?S.lvM:S.lvD)).map(([l,f])=>`${l}º: ${f}`).join(' · ')||'—';
- const da=2*(S.lvM-BASE_LV.m), dd=2*(S.lvD-BASE_LV.d);
+ const da=2*(S.lvM-BASE_LV.m), dd=3*(S.lvD-BASE_LV.d);
  const bl=PETS.brasa, bq=petBase('brasa'), nb=Math.max(1,D.tot);
  return `<h4 style="margin-top:1rem">Próximo nível</h4><table class="mini-tbl">${'<tr>'+lvlPreview('m')+'</tr><tr>'+lvlPreview('d')+'</tr>'}</table>
  <h4 style="margin-top:1rem">Habilidades de classe que a Cael já tem</h4><table class="mini-tbl"><tr><td>Mago ${S.lvM}</td><td>${feats('m')}</td></tr><tr><td>Druida ${S.lvD}</td><td>${feats('d')}</td></tr></table>
- ${da||dd?`<p class="side-hint" style="margin-top:.5rem">Desde Druida 1 / Mago 5: escolher <b>${Math.max(0,da)}</b> magia(s) arcana(s) e <b>${Math.max(0,dd)}</b> divina(s) novas (2 por nível de cada classe), em <b>+ Nova magia</b> ou no catálogo.</p>`:''}
+ ${da||dd?`<p class="side-hint" style="margin-top:.5rem">Desde Druida 1 / Mago 5: escolher <b>${Math.max(0,da)}</b> magia(s) arcana(s) e <b>${Math.max(0,dd)}</b> divina(s) novas (2 por nível de Mago, 3 por nível de Druida Ermitão), em <b>+ Nova magia</b> ou no catálogo.</p>`:''}
  <h4 style="margin-top:1rem">🐺 Brasa · nível ${nb}</h4><table class="mini-tbl"><tr><td>PV máximos</td><td>${LIMITS.brasaMax}</td></tr><tr><td>Mordida</td><td>${sg(bq.attacks[0].atk)} · ${bq.attacks[0].dmg}</td></tr><tr><td>CA · Fort · Ref · Von</td><td>${bq.ca} · ${sg(bq.fort)} · ${sg(bq.ref)} · ${sg(bq.von)}</td></tr><tr><td>Iniciativa</td><td>${sg(bq.init)}</td></tr><tr><td>CD da baforada</td><td>${16+D.dHalf}</td></tr></table>
  <p class="side-hint" style="margin-top:.5rem">Companheiro animal (p. 53): a cada nível, +1 BBA e +4 PV + Con (a Brasa tem Vitalidade: +8 PV por nível), mais a tabela de benefícios por nível: perícias treinadas +1, ½ nível em CA, resistências e dano, talento nos níveis ímpares e ponto de habilidade nos pares. Talento e ponto de habilidade da Brasa são escolhas suas: anote no Diário. Nova habilidade de forma selvagem no 10º, 15º e 20º nível (aprimorada a partir do 10º, maior a partir do 15º).</p>`;
 }
