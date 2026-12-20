@@ -10,15 +10,15 @@
 /* Fada: violeta + magenta (análogas), verde-menta como complementar para o divino */
 [data-theme="fada"]{--bg:#120f1a;--surface:#1c1727;--surface2:#262036;--border:#4a4063;--text:#eee8f7;--text2:#c4b9d6;--muted:#a196b6;--accent:#c3a6ff;--accent2:#f2a7cf;--on-accent:#1a1028;
  --pv:#ff8fa3;--campo:#7fd8e6;--pma:#8fb4ff;--pmd:#8fdca8;--pa:#f5cf72;--danger:#ff7a7a;
- --sch-fogo:#ff9a62;--sch-def:#8fb4ff;--sch-ilusao:#e39bf0;--sch-natureza:#8fdca8;--sch-util:#c2d39f;--sch-sprite:#c3a6ff;--shadow:0 20px 60px rgba(0,0,0,.55);color-scheme:dark}
+ --sch-fogo:#ff9a62;--sch-def:#8fb4ff;--sch-ilusao:#e39bf0;--sch-natureza:#8fdca8;--sch-util:#c2d39f;--sch-elem:#7fd6e0;--sch-sprite:#c3a6ff;--shadow:0 20px 60px rgba(0,0,0,.55);color-scheme:dark}
 /* Chamas: laranja + âmbar (análogas), azul como complementar para o arcano */
 [data-theme="chamas"]{--bg:#15100c;--surface:#201812;--surface2:#2b2018;--border:#5a4430;--text:#f5ece2;--text2:#d6c2ae;--muted:#ae9984;--accent:#ffa45c;--accent2:#ffd166;--on-accent:#1e1208;
  --pv:#ff8a7a;--campo:#7fd3e0;--pma:#93b5ff;--pmd:#9bd98f;--pa:#ffd166;--danger:#ff7b6b;
- --sch-fogo:#ff8a4c;--sch-def:#93b5ff;--sch-ilusao:#e2a0e6;--sch-natureza:#9bd98f;--sch-util:#cfc690;--sch-sprite:#d0b3ff;--shadow:0 20px 60px rgba(0,0,0,.6);color-scheme:dark}
+ --sch-fogo:#ff8a4c;--sch-def:#93b5ff;--sch-ilusao:#e2a0e6;--sch-natureza:#9bd98f;--sch-util:#cfc690;--sch-elem:#86d3de;--sch-sprite:#d0b3ff;--shadow:0 20px 60px rgba(0,0,0,.6);color-scheme:dark}
 /* Pergaminho: tema claro para ambientes iluminados */
 [data-theme="pergaminho"]{--bg:#efe6d3;--surface:#faf5ea;--surface2:#f1e7d4;--border:#a8916a;--text:#2b2118;--text2:#4f3f2e;--muted:#6a5843;--accent:#6b3aa8;--accent2:#9c3d2a;--on-accent:#ffffff;
  --pv:#a8213a;--campo:#1b6573;--pma:#2a4fa8;--pmd:#2b7041;--pa:#7d5800;--danger:#ad2318;
- --sch-fogo:#a8411a;--sch-def:#2a4fa8;--sch-ilusao:#86358f;--sch-natureza:#2b7041;--sch-util:#566428;--sch-sprite:#6b3aa8;--shadow:0 20px 50px rgba(60,40,10,.25);color-scheme:light}
+ --sch-fogo:#a8411a;--sch-def:#2a4fa8;--sch-ilusao:#86358f;--sch-natureza:#2b7041;--sch-util:#566428;--sch-elem:#17697a;--sch-sprite:#6b3aa8;--shadow:0 20px 50px rgba(60,40,10,.25);color-scheme:light}
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{font-size:17px}
@@ -479,9 +479,9 @@ const SPELL_DB = [
 {"id": "visao_cacador", "name": "Visão do Caçador", "nivel": "N3", "pm": "3", "school": "util", "lvl": "arcana 3 (transmutação)", "exec": "Ação padrão", "alc": "Pessoal", "alvo": "Você", "dur": "1 hora", "tr": "Nenhum", "cd": "—", "desc": "O conjurador ganha uma visão especial, enxergando objetos e criaturas pela quantidade de calor que emitem. Esta visão infravermelha permite ao arcano ver criaturas invisíveis e ignorar camuflagem (incluindo camuflagem total). Além disso, concede +5 em testes de percepção visuais para notar criaturas escondidas, +5 em testes de Sobrevivência para rastrear e +2 nas jogadas de ataque.", "cael": "<strong>3 PM · 1 hora</strong>. +2 nos ataques com arco por uma hora inteira, vê invisíveis e ignora camuflagem total. Com o Faro do familiar, fecha a cobertura contra furtividade.", "tags": ["Transmutação", "Visão", "Buff"], "star": false, "prepared": true, "arcana": true},
 {"id": "maos_magicas", "name": "Mãos Mágicas", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (transmutação)", "exec": "Ação padrão", "alc": "9m", "alvo": "1 objeto com até 2kg", "dur": "Concentração", "tr": "Nenhum", "cd": "—", "desc": "Você pode mover um objeto à distância. A cada rodada, você pode mover o objeto até 4,5m em qualquer direção (até o alcance da magia).", "cael": "<strong>0 PM</strong>. Alavancas, chaves e objetos suspeitos sem se expor. Com o tamanho Mínimo da Sprite, ótima para exploração furtiva.", "tags": ["Transmutação", "Sem PM", "Exploração"], "star": false, "prepared": true, "arcana": true},
 {"id": "mensagem", "name": "Mensagem", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (transmutação)", "exec": "Ação padrão", "alc": "30m", "alvo": "1 criatura", "dur": "1 minuto", "tr": "Nenhum", "cd": "—", "desc": "Você e o alvo podem trocar mensagens telepaticamente. Mensagem transmite som, não significado ou seja, você e o alvo devem falar um idioma comum para se entenderem.", "cael": "<strong>0 PM</strong>. Cael faz o reconhecimento voando e reporta em silêncio. Exige idioma em comum com o alvo.", "tags": ["Transmutação", "Sem PM", "Scouting"], "star": false, "prepared": true, "arcana": true},
-{"id": "raio_frio", "name": "Raio de Frio", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (frio)", "exec": "Ação padrão", "alc": "9m", "alvo": "Raio", "dur": "Instantânea", "tr": "Reflexos (veja abaixo)", "cd": "CD 13", "desc": "Você dispara um raio de frio. Faça um ataque de toque à distância. Se acertar, o alvo sofre 1d3 pontos de dano, e penalidade de –1 nas jogadas de ataque na rodada seguinte.", "cael": "<strong>0 PM</strong>. Com ½ nível: <strong>1d3+3</strong>, e o alvo fica com −1 nos ataques na rodada seguinte. Com Acumular Energia (+2 PM, ação de movimento): 1d4+3. Opção contra inimigos imunes ou resistentes a fogo. Em Chamas! e Evocação Econômica não se aplicam.", "tags": ["Frio", "Sem PM", "Toque distância"], "star": false, "prepared": true, "arcana": true},
-{"id": "raio_acido", "name": "Raio de Ácido", "nivel": "N0", "pm": "0", "school": "util", "lvl": "arcana 0 (ácido)", "exec": "Ação padrão", "alc": "9m", "alvo": "Raio", "dur": "Instantânea", "tr": "Reflexos (veja abaixo)", "cd": "CD 13", "desc": "Você dispara um raio de ácido. Faça um ataque de toque à distância. Se acertar, o alvo sofre 1d3 pontos de dano, mais 1 ponto de dano na rodada seguinte.", "cael": "<strong>0 PM</strong>. Com ½ nível: <strong>1d3+3</strong>, mais 1 na rodada seguinte. Com Acumular Energia (+2 PM, ação de movimento): 1d4+3. Opção contra inimigos imunes ou resistentes a fogo. Em Chamas! e Evocação Econômica não se aplicam.", "tags": ["Ácido", "Sem PM", "Toque distância"], "star": false, "prepared": true, "arcana": true},
-{"id": "astucia_raposa", "name": "Astúcia da Raposa", "nivel": "N2", "pm": "2", "school": "util", "lvl": "arcana 2 (transmutação)", "exec": "Ação padrão", "alc": "Toque", "alvo": "1 criatura", "dur": "1 minuto", "tr": "Nenhum", "cd": "—", "desc": "Esta magia acelera o raciocínio do alvo, fornecendo Inteligência +4. Um aumento temporário de Inteligência não concede perícias ou PM adicionais, mas aumenta a CD para resistir a magias.", "cael": "<strong>2 PM · 1 minuto</strong>. INT 16 → 20 (mod +3 → +5): CD arcana <strong>13+N → 15+N</strong> (Bola de Fogo CD 18). Duração curta: só vale lançar no início de uma luta longa, antes das magias com TR. O toggle na barra lateral atualiza a CD exibida.", "tags": ["Transmutação", "Buff", "CD +2"], "star": false, "prepared": true, "arcana": true},
+{"id": "raio_frio", "name": "Raio de Frio", "nivel": "N0", "pm": "0", "school": "elem", "lvl": "arcana 0 (frio)", "exec": "Ação padrão", "alc": "9m", "alvo": "Raio", "dur": "Instantânea", "tr": "Reflexos (veja abaixo)", "cd": "CD 13", "desc": "Você dispara um raio de frio. Faça um ataque de toque à distância. Se acertar, o alvo sofre 1d3 pontos de dano, e penalidade de –1 nas jogadas de ataque na rodada seguinte.", "cael": "<strong>0 PM</strong>. Com ½ nível: <strong>1d3+3</strong>, e o alvo fica com −1 nos ataques na rodada seguinte. Com Acumular Energia (+2 PM, ação de movimento): 1d4+3. Opção contra inimigos imunes ou resistentes a fogo. Em Chamas! e Evocação Econômica não se aplicam.", "tags": ["Frio", "Sem PM", "Toque distância"], "star": false, "prepared": true, "arcana": true},
+{"id": "raio_acido", "name": "Raio de Ácido", "nivel": "N0", "pm": "0", "school": "elem", "lvl": "arcana 0 (ácido)", "exec": "Ação padrão", "alc": "9m", "alvo": "Raio", "dur": "Instantânea", "tr": "Reflexos (veja abaixo)", "cd": "CD 13", "desc": "Você dispara um raio de ácido. Faça um ataque de toque à distância. Se acertar, o alvo sofre 1d3 pontos de dano, mais 1 ponto de dano na rodada seguinte.", "cael": "<strong>0 PM</strong>. Com ½ nível: <strong>1d3+3</strong>, mais 1 na rodada seguinte. Com Acumular Energia (+2 PM, ação de movimento): 1d4+3. Opção contra inimigos imunes ou resistentes a fogo. Em Chamas! e Evocação Econômica não se aplicam.", "tags": ["Ácido", "Sem PM", "Toque distância"], "star": false, "prepared": true, "arcana": true},
+{"id": "astucia_raposa", "name": "Astúcia da Raposa", "nivel": "N2", "pm": "2", "school": "util", "lvl": "arcana 2 (transmutação)", "exec": "Ação padrão", "alc": "Toque", "alvo": "1 criatura", "dur": "1 minuto", "tr": "Nenhum", "cd": "—", "desc": "Esta magia acelera o raciocínio do alvo, fornecendo Inteligência +4. Um aumento temporário de Inteligência não concede perícias ou PM adicionais, mas aumenta a CD para resistir a magias.", "cael": "<strong>2 PM · 1 minuto</strong>. INT 17 → 21 (mod +3 → +5): CD arcana <strong>13+N → 15+N</strong> (Bola de Fogo CD 18). Duração curta: só vale lançar no início de uma luta longa, antes das magias com TR. O toggle na barra lateral atualiza a CD exibida.", "tags": ["Transmutação", "Buff", "CD +2"], "star": false, "prepared": true, "arcana": true},
 {"id": "orientacao", "name": "Orientação", "nivel": "N0", "pm": "0", "school": "natureza", "arcana": false, "lvl": "divina 0 (adivinhação)", "exec": "Ação padrão", "alc": "Toque", "alvo": "1 criatura", "dur": "1 minuto ou até ser descarregada", "tr": "Nenhum", "cd": "—", "desc": "O alvo desta magia recebe um bônus de +1 em uma jogada ou teste realizado dentro da duração da magia. O bônus deve ser usado antes da jogada ou teste ser feito.", "cael": "<strong>Divina · 0 PM</strong>. +1 gratuito antes de um teste importante (Sobrevivência, Adestrar Animais, Diplomacia). Declare antes de rolar.", "tags": ["Adivinhação", "Divina", "Sem PM"], "star": false, "prepared": true},
 {"id": "purificar_alimentos", "name": "Purificar Alimentos", "nivel": "N0", "pm": "0", "school": "natureza", "arcana": false, "lvl": "divina 0 (transmutação)", "exec": "Ação padrão", "alc": "9m", "alvo": "Até 1kg de comida ou bebida", "dur": "Instantânea", "tr": "Nenhum", "cd": "—", "desc": "Esta magia purifica comida ou bebida suja, estragada, contaminada ou envenenada, deixando-a pronta para consumo.", "cael": "<strong>Divina · 0 PM</strong>. Água de poço suspeita, banquete de anfitrião duvidoso, rações estragadas: resolve sem custo.", "tags": ["Transmutação", "Divina", "Sem PM", "Exploração"], "star": false, "prepared": true},
 {"id": "intuir_direcao", "name": "Intuir Direção", "nivel": "N0", "pm": "0", "school": "natureza", "arcana": false, "lvl": "arcana 0, divina 0 (adivinhação)", "exec": "Ação padrão", "alc": "Pessoal", "alvo": "Você", "dur": "Instantânea", "tr": "Nenhum", "cd": "—", "desc": "Você consegue sentir a direção norte, o que fornece +4 em testes de Sobrevivência para não se perder.", "cael": "<strong>Divina · 0 PM</strong>. Sobrevivência +12 +4 = <strong>+16 para não se perder</strong>.", "tags": ["Adivinhação", "Arcana/Divina", "Sem PM"], "star": false, "prepared": true},
@@ -497,7 +497,7 @@ const SPELL_DB = [
 {id:"clarao_esquecimento",name:"Clarão do Esquecimento",nivel:"N3",pm:"3",school:"ilusao",exec:"Ação padrão",alc:"9m",alvo:"Cone",dur:"Instantânea",tr:"Vontade anula",cd:"CD 16",desc:"Cone de luz intensa. Falha: alvo <strong>esquece as últimas 24 horas</strong> + fica cego por 1d4 rodadas.",cael:"<strong>3 PM</strong>. CD 16 Vontade. Esquecimento apaga testemunhas, desfaz alianças recentes, cancela informações obtidas. Cegueira em área como bônus. Situacional mas devastador quando relevante.",tags:["Ilusão","Luz","Controle","Cone"],star:false,prepared:true,arcana:true,off:true},
 {id:"gas_luigi",name:"Apavorante Gás de Luigi",nivel:"N0",pm:"0",school:"util",exec:"Ação padrão",alc:"9m",alvo:"1 criatura",dur:"1 minuto",tr:"Fortitude anula",cd:"CD 13",desc:"A vítima sofre flatulência incontrolável. <strong>−4 em Furtividade</strong>. Rastreadores pelo faro recebem +8 em Sobrevivência.",cael:"<strong>0 PM</strong>. CD 13. Altamente temático para a fada travessa. Arruína missões stealth inimigas, torna rastreamento trivial, e produz constrangimento cinematográfico. Confirme o Faro do familiar: +8+4 = +12 rastrear o alvo.",tags:["Ilusão","Sem PM","Travessa","Situacional"],star:false,prepared:true,arcana:true,off:true},
 {id:"arrombar",name:"Arrombar",nivel:"N2",pm:"2",school:"util",exec:"Ação padrão",alc:"9m",alvo:"1 porta/baú/janela",dur:"Instantânea",tr:"Nenhum",cd:"—",desc:"Abre portas, baús e janelas trancados. Afrouxa grilhões, solta correntes. Neutraliza Tranca Arcana por 10 minutos.",cael:"<strong>2 PM</strong>. Exploração básica. Combine com Mãos Mágicas para operar a distância. Se a porta tem Tranca Arcana, ainda funciona (neutraliza por 10 min). Útil para resgatar aliados presos.",tags:["Transmutação","Exploração"],star:false,prepared:true,arcana:true,off:true},
-{id:"choque_estatico",name:"Choque Estático",nivel:"N2",pm:"2",school:"util",exec:"Ação padrão",alc:"6m",alvo:"Arcos de eletricidade",dur:"1 minuto",tr:"Fortitude parcial",cd:"CD 15",desc:"Por 1 minuto: ação padrão → dispara arco a 6m causando <strong>2d8+3 de eletricidade + atordoado 1 rodada</strong>.",cael:"<strong>2 PM · sustentado 1 minuto</strong>. Componente: 5 anéis metálicos (não consumidos). CD 15. Alternativa elétrica quando fogo não for eficaz (resistência). Atordoamento é CC valioso para o grupo.",tags:["Eletricidade","Sustentado","CC"],star:false,prepared:true,arcana:true,off:true},
+{id:"choque_estatico",name:"Choque Estático",nivel:"N2",pm:"2",school:"elem",exec:"Ação padrão",alc:"6m",alvo:"Arcos de eletricidade",dur:"1 minuto",tr:"Fortitude parcial",cd:"CD 15",desc:"Por 1 minuto: ação padrão → dispara arco a 6m causando <strong>2d8+3 de eletricidade + atordoado 1 rodada</strong>.",cael:"<strong>2 PM · sustentado 1 minuto</strong>. Componente: 5 anéis metálicos (não consumidos). CD 15. Alternativa elétrica quando fogo não for eficaz (resistência). Atordoamento é CC valioso para o grupo.",tags:["Eletricidade","Sustentado","CC"],star:false,prepared:true,arcana:true,off:true},
 {id:"bom_fruto",name:"Bom Fruto",nivel:"N1",pm:"1",school:"natureza",exec:"Ação padrão",alc:"Toque",alvo:"Até 4 frutos",dur:"1 dia",tr:"Nenhum",cd:"—",desc:"Transforma até 4 frutos recém-colhidos em itens mágicos. Cada um: alimenta como refeição completa e recupera <strong>1d4 PV</strong>.",cael:"<strong>Divina · 1 PM por dia · 4 frutos</strong>. Sustain fora de combate sem custo extra. Com Empatia Selvagem, Cael sempre consegue frutos adequados. <em>Reserve PM Divino para curas urgentes — use Bom Fruto para recuperação lenta.</em>",tags:["Transmutação","Divina","Cura leve","Exploração"],star:false,prepared:true,arcana:false,off:true},
 {id:"invis_animais",name:"Invisibilidade contra Animais",nivel:"N1",pm:"1",school:"natureza",exec:"Ação padrão",alc:"Toque",alvo:"1 criatura",dur:"10 minutos",tr:"Nenhum",cd:"—",desc:"Animais não detectam o alvo de nenhuma forma (visão, olfato, outros sentidos). Cancelado por ataque ou magia agressiva.",cael:"<strong>Divina · 1 PM · 10 minutos</strong>. Cael raramente precisa fugir de animais com Empatia Selvagem — mas aliados sim. Excelente para infiltrar regiões com guardiões animais ou cruzar territórios de criaturas selvagens.",tags:["Abjuração","Divina","Invisibilidade"],star:false,prepared:true,arcana:false,off:true}
 ];
@@ -530,11 +530,12 @@ const STEP = {3:4,4:6,6:8,8:10,10:12};
 const OBJ = {2:'Um cajado',3:'Uma bala de funda',4:'Uma melancia',5:'Um colar de pérolas falsas',6:'Um barril grande cheio de manteiga',7:'Um sabre obra-prima',8:'Uma lente de aumento',9:'Uma granada',10:'Um escudo grande',11:'Uma galinha',12:'Um chapéu Enorme'};
 
 const SCH = {
- fogo:{icon:'🔥',label:'Fogo'}, def:{icon:'🛡',label:'Defesa'}, ilusao:{icon:'🎭',label:'Ilusão'},
+ fogo:{icon:'🔥',label:'Fogo'}, elem:{icon:'❄️',label:'Outros elementos'}, def:{icon:'🛡',label:'Defesa'}, ilusao:{icon:'🎭',label:'Ilusão'},
  util:{icon:'🔧',label:'Utilidade'}, natureza:{icon:'🌿',label:'Natureza'}, sprite:{icon:'✨',label:'Sprite'},
 };
 const SCHOOL_NOTES = {
  fogo:'Evocação Econômica: magias de fogo custam 1 PM a menos (mínimo 1). Dano variável recebe +3 (½ nível); dano fixo, como a explosão de Em Chamas!, não. Combustão e Combustão em Massa são ação livre.',
+ elem:'Cael conhece a magia dos outros elementos, mas evita usá-los: o fogo vem sempre primeiro. Evocação Econômica (fogo) e Em Chamas! não valem aqui.',
  def:'Pré-combate: Armadura Arcana (CA 27) e Fogo Amigo no grupo, ambos por 1 hora. Campo de Força Menor é ação livre e só segura dano físico.',
  ilusao:'Disfarce Ilusório não tem limite de tamanho; Alterar-se só chega a Minúsculo para a Cael. As Imagens exigem concentração.',
  util:'Velocidade pode ir em aliado (9m). Astúcia da Raposa dá +2 na CD arcana por 1 minuto.',
@@ -542,7 +543,7 @@ const SCHOOL_NOTES = {
  sprite:'Habilidades raciais: 0 PM, uso ilimitado.',
 };
 const TABS = [
- {id:'fogo'},{id:'def'},{id:'ilusao'},{id:'util'},{id:'natureza'},{id:'sprite'},
+ {id:'fogo'},{id:'elem'},{id:'def'},{id:'ilusao'},{id:'util'},{id:'natureza'},{id:'sprite'},
  {sep:true},
  {id:'talentos',icon:'⚡',label:'Talentos'},
  {id:'combos',icon:'◉',label:'Combos'},
@@ -585,7 +586,7 @@ const CAEL_TALENTS = [
 ];
 // Os números base da ficha já contam todos estes talentos: desativar ou excluir um deles tira o efeito.
 const TAL_VER=3;
-const MAG_VER=2, MAG_NOVAS=['raio_acido','raio_frio'];
+const MAG_VER=3, MAG_NOVAS=['raio_acido','raio_frio'];
 const TAL_FX={t_desl:{ini:-4,perc:-4},t_hesi:{ref:-3},t_doen:{fort:-3},t_fort:{fort:2},t_vonD:{von:2},t_vonM:{von:2}};
 const ACEL_MAX=3;
 const AURENNA={id:'aurenna',morto:true,nome:'Aurenna',tipo:'Parceira (Liderança)',especie:'Meio-dríade · arqueira nível 4 · Média',pvMax:48,ca:21,desl:9,fort:6,ref:10,von:3,ataque:'Arco longo magistral brutal equilibrado (x3)',atk:16,dano:'1d8+1d6+10',
@@ -648,11 +649,14 @@ function loadState(src){
  if(!['fada','chamas','pergaminho'].includes(s.theme)) s.theme='fada';
  if(!Array.isArray(s.spells)) s.spells=JSON.parse(JSON.stringify(SPELL_DB));
  s.spells=s.spells.filter(x=>x&&x.id&&x.name);
- if((Number(s.magVer)||0)<MAG_VER){ // magias incluídas depois que o estado foi salvo: entram uma única vez
+ const magV=Number(s.magVer)||0;
+ if(magV<2){ // magias incluídas depois que o estado foi salvo: entram uma única vez
   SPELL_DB.filter(n=>MAG_NOVAS.includes(n.id)&&!s.spells.some(x=>x.id===n.id||semAcento(x.name)===semAcento(n.name))).forEach(n=>{
    const i=s.spells.findIndex(x=>x.id==='mensagem'); s.spells.splice(i<0?s.spells.length:i+1,0,JSON.parse(JSON.stringify(n))); });
-  s.magVer=MAG_VER;
- } s.spells.forEach(x=>{ if(x.arcana===undefined) x.arcana = x.school!=='natureza'; if(!SCH[x.school]) x.school='util'; });
+ }
+ if(magV<3) s.spells.forEach(x=>{ if(['raio_acido','raio_frio','choque_estatico'].includes(x.id)&&x.school==='util') x.school='elem'; if(x.id==='astucia_raposa'&&x.cael) x.cael=x.cael.replace('INT 16 → 20','INT 17 → 21'); }); // aba Outros elementos
+ s.magVer=MAG_VER;
+ s.spells.forEach(x=>{ if(x.arcana===undefined) x.arcana = x.school!=='natureza'; if(!SCH[x.school]) x.school='util'; });
  if(!Array.isArray(s.tmp)) s.tmp=[]; if(!Array.isArray(s.log)) s.log=[]; if(!Array.isArray(s.logArchive)) s.logArchive=[]; s.combat=!!s.combat; s.round=Number(s.round)||0;
  if(typeof s.wallet!=='number'){ s.wallet=Math.round((Number(s.diario.to)||0)*100); s.wlog=(s.diario.toLog||[]).map(l=>({d:l.d,v:Math.round(l.v*100),m:l.m})); }
  if(!Array.isArray(s.wlog)) s.wlog=[]; if(!Array.isArray(s.itens)) s.itens=[];
@@ -1492,10 +1496,10 @@ class FX{
 // ═══ EXPORTAR ═══
 function exportarMagias() {
   const schoolNames = {
-    fogo:'🔥 Fogo', def:'🛡 Defesa', ilusao:'🎭 Ilusão',
+    fogo:'🔥 Fogo', elem:'❄️ Outros elementos', def:'🛡 Defesa', ilusao:'🎭 Ilusão',
     natureza:'🌿 Natureza', util:'🔧 Utilidade', sprite:'✨ Sprite'
   };
-  const schoolOrder = ['fogo','def','ilusao','natureza','util','sprite'];
+  const schoolOrder = ['fogo','elem','def','ilusao','natureza','util','sprite'];
 
   let html = `<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8">
 <title>Magias de Cael — Grimório</title>
@@ -1634,7 +1638,7 @@ function renderLvlModal(){
 }
 
 // ═══ BÔNUS TEMPORÁRIOS ═══
-const CAEL_ATTR={FOR:8,DES:18,CON:8,INT:16,SAB:16,CAR:20};
+const CAEL_ATTR={FOR:8,DES:18,CON:8,INT:17,SAB:16,CAR:20};
 const TMP_TARGETS=[['hab:FOR','Força'],['hab:DES','Destreza'],['hab:CON','Constituição'],['hab:INT','Inteligência'],['hab:SAB','Sabedoria'],['hab:CAR','Carisma'],
  ['res:todas','Todos os testes de resistência'],['res:fort','Fortitude'],['res:ref','Reflexos'],['res:von','Vontade'],['ca','CA'],['atk','Jogadas de ataque'],['dano','Dano'],['cd','CD das magias'],['per:todas','Todas as perícias']];
 function tsum(alvo){ return (S.tmp||[]).reduce((a,t)=>a+(t.on&&t.alvo===alvo?nb(t.valor):0),0); }
@@ -1773,7 +1777,7 @@ function renderCatList(){
 const cap = s => s ? s.charAt(0).toUpperCase()+s.slice(1) : '';
 function addFromCat(i){
  const c=CATALOG[i], arc=CQ.t==='arcana', lv=arc?c.a:c.d, fire=/fogo/.test(c.sch);
- const school = !arc ? 'natureza' : fire ? 'fogo' : /ilus/.test(c.sch) ? 'ilusao' : /abjura/.test(c.sch) ? 'def' : 'util';
+ const school = !arc ? 'natureza' : fire ? 'fogo' : /ácido|frio|eletricidade/.test(c.sch) ? 'elem' : /ilus/.test(c.sch) ? 'ilusao' : /abjura/.test(c.sch) ? 'def' : 'util';
  const pm = lv===0 ? 0 : (arc&&fire ? Math.max(1,lv-1) : lv), hasTr=c.tr&&!/^nenhum/i.test(c.tr);
  S.spells.push({id:'m_'+uid(),name:c.name,nivel:'N'+lv,pm:String(pm),school,arcana:arc,lvl:`${arc?'arcana':'divina'} ${lv} (${c.sch})`,exec:cap(c.exec),alc:c.alc,alvo:c.alvo,dur:c.dur,tr:cap(c.tr)||(c.como?'Veja a magia base':'Nenhum'),cd:hasTr?`CD ${13+lv}`:'—',
   desc:c.como?`${c.como}, com as diferenças descritas no livro.`:'',cael:'',tags:['Livro'],star:false,prepared:true,off:false});
